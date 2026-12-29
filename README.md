@@ -1,4 +1,4 @@
-[github-profile-readme.md](https://github.com/user-attachments/files/36984950/github-profile-readme.md)
+
 # Hi there, I'm Harutyun Nazinyan 👋
 
 **Junior Web Developer** | **React · TypeScript · Node.js · MongoDB · Playwright**\
